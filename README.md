@@ -6,7 +6,7 @@
 
 A collection of pragmatic shell tools to enhance the [Codex CLI](https://github.com/google/codex-cli) (v0.39+) experience. It fixes session workflows, introduces isolated profiles, and adds a powerful notes system.
 
-Designed for `bash` and `zsh`, tested on Linux, WSL, and macOS.
+Designed for `bash` and `zsh`, yet has not being tested on Linux, WSL, and macOS.
 
 ---
 
@@ -148,7 +148,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 一套用于增强 [Codex CLI](https://github.com/google/codex-cli) (v0.39+) 体验的 Shell 工具。它修复了会话工作流，引入了隔离的配置文件，并增加了一套强大的笔记系统。
 
-专为 `bash` 和 `zsh` 设计，已在 Linux、WSL 和 macOS 上测试通过。
+专为 `bash` 和 `zsh` 设计，但尚未在 Linux、WSL 和 macOS 上测试通过。
 
 ---
 
